@@ -35,28 +35,28 @@ Pass.
 
 ### 3. Branch, commit and push in GitHub Desktop
 
-Not taken. Start at step 1.
+Pass.
 
 ### 4. Deploy a Worker that reads a Neon table
 
-Not taken. Start at step 5.
+Pass. Deployed a Worker that returned {"count":3} from a Neon table; .dev.vars was git-ignored and no connection string was committed; deleted the Worker and the database afterwards.
 
 ### 5. Explain an agent loop, a tool and an MCP server
 
-Not taken. Start at step 2.
+Pass. Wrote one or two sentences on model call, token, tool, agent loop, MCP server and AI Worker; checked against the book's pages on an agent in code and MCP in one picture.
 
 ### 6. Write an Agent Skill that Claude picks at the right time
 
-Not taken. Start at step 4.
+Pass. Wrote `skills/interview-debrief/SKILL.md` (plus copies in `.claude/skills` and `.agents/skills`); Claude used it exactly once, for the interview-notes request, and not for the other two.
 
 ### 7. Build a golden set and price a model call
 
-Not taken. Start at step 6.
+Pass. Five bank-line cases scored 5/5. One run with Claude Sonnet 5.6 (estimated 85 input tokens at $2/M and 30 output tokens at $10/M) cost about $0.00047.
 
-I start at step 1.
+I start at step 7.
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned: I can direct Claude Code (or Codex) from a spec and tests, read a short TypeScript module, commit and tag in GitHub Desktop, deploy and remove a Worker that reads Neon, explain an agent loop and MCP server in my own words, write a skill Claude loads only when needed, and price one model call from its tokens.
+- What was hard, and how I got past it: Test 4 was new to me, so I let the agent run the Cloudflare and Neon CLIs, checked the Worker returned the right answer, then deleted both resources. Test 5 took care, so I wrote each definition in my own words and checked it against the book's pages.
+- What I will learn next on my own: Build the durable worker in step 18 and keep improving my prompts and tests.
