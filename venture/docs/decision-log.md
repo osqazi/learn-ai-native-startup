@@ -1,0 +1,6 @@
+# Decision log — MetaLog International
+
+| Date | Decision | Options considered | Who decided | Why | Evidence | What would change it |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | Venture: MetaLog International | MetaLog International; Ledger Desk (default) | me | Chosen by the founder as the working name | Founder's statement | A change of working name if the problem or market shifts |
+| 2026-12-26 | First target market and product: AI-native ERP for ~250-employee manufacturers, replacing the legacy Catalyst (Java applet) ERP | Manufacturers vs travel/housing societies; free 2-3 month pilot vs small paid pilot | me | Problem: automate and modernize the ERP so it is AI-native and efficient. Customer: ~250-employee manufacturers (CFO, operations, production, finance, audit, accounts). Why me: finance plus tech, proven on MetaTajir. Current state: Catalyst ERP is complex, reports wrong, not user-friendly. Go-to-market: free 2-3 month pilot, then annual/monthly subscription plus service fees; success = 3 manufacturers in 12 months. | MetaTajir FBR invoicing case study; MetaLog case-studies page | Three unknowns: (1) production line processes not yet understood; (2) whether staff adopt the change; (3) whether a working AI-native ERP can be delivered for one manufacturer in 2-3 months |
