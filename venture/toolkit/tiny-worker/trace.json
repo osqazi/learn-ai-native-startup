@@ -1,0 +1,30 @@
+{
+  "provider": "openrouter",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "task": "Suggest the stock item code for the supplier invoice line 'OAK BOARD 18MM 40 SHEETS 3,200.00' and say why.",
+  "stopReason": "answered",
+  "turns": 2,
+  "totalCostUsd": 0,
+  "calls": [
+    {
+      "turn": 1,
+      "stopReason": "tool_use",
+      "toolsAsked": [
+        "lookupStockItems"
+      ],
+      "inputTokens": 405,
+      "outputTokens": 89,
+      "costUsd": 0,
+      "durationMs": 3916
+    },
+    {
+      "turn": 2,
+      "stopReason": "end_turn",
+      "toolsAsked": [],
+      "inputTokens": 487,
+      "outputTokens": 208,
+      "costUsd": 0,
+      "durationMs": 2991
+    }
+  ]
+}
